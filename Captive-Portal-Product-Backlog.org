@@ -9,7 +9,7 @@
 
 *** Sprint 2: Ad Display Engine, Admin Security & Back-Office Management
 
-|PBI#|Issue Title|Sprint #|
+|PBI#|Issue Title|Sprint|
 |5|Promotional Advertisement Display on Guest Portal| 2 |
 |6|Administrative Login & Route Security| 2 |
 |7|Desktop Admin Dashboard — Ad Upload & On/Off Toggle| 2 |

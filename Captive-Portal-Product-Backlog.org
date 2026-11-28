@@ -2,7 +2,7 @@
 
 |PBI#|Issue Title|Sprint|
 |1A|Knowledge Acquisition - SOLID Principles (Part One)| 1 |
-|1B|Knowledge Acquisition — SOLID Principles (Part Two)| 1 |
+|1B|Knowledge Acquisition - SOLID Principles (Part Two)| 1 |
 |2|.NET 10 Scaffold, SQLite Schema & WTAMU Brand Theme| 1 |
 |3|Mobile-First Guest Captive Portal Landing Page| 1 |
 |4|Email Legitimacy Validation & Abstracted Portal/CRM Hooks| 1 |

@@ -1,16 +1,18 @@
 *** Sprint 1: Architecture Foundation & Guest Captive Portal (End-to-End Guest Flow)
 
-|PBI-01A: Knowledge Acquisition - SOLID Principles (Part One)| Sprint 1 |
-|PBI-01B: Knowledge Acquisition — SOLID Principles (Part Two)| Sprint 1 |
-|PBI-02: .NET 10 Scaffold, SQLite Schema & WTAMU Brand Theme|Sprint 1 |
-|PBI-03: Mobile-First Guest Captive Portal Landing Page| Sprint 1 |
-|PBI-04: Email Legitimacy Validation & Abstracted Portal/CRM Hooks| Sprint 1 |
+|PBI#|Issue Title|Sprint|
+|1A|Knowledge Acquisition - SOLID Principles (Part One)| 1 |
+|1B|Knowledge Acquisition — SOLID Principles (Part Two)| 1 |
+|2|.NET 10 Scaffold, SQLite Schema & WTAMU Brand Theme| 1 |
+|3|Mobile-First Guest Captive Portal Landing Page| 1 |
+|4|Email Legitimacy Validation & Abstracted Portal/CRM Hooks| 1 |
 
 *** Sprint 2: Ad Display Engine, Admin Security & Back-Office Management
 
-|PBI-05: Promotional Advertisement Display on Guest Portal| Sprint 2 |
-|PBI-06: Administrative Login & Route Security| Sprint 2 |
-|PBI-07: Desktop Admin Dashboard — Ad Upload & On/Off Toggle| Sprint 2 |
-|PBI-08: Admin Guest Email Export (CSV Download)| Sprint 2 |
+|PBI#|Issue Title|Sprint #|
+|5|Promotional Advertisement Display on Guest Portal| 2 |
+|6|Administrative Login & Route Security| 2 |
+|7|Desktop Admin Dashboard — Ad Upload & On/Off Toggle| 2 |
+|8|Admin Guest Email Export (CSV Download)| 2 |
 
 
